@@ -1,0 +1,25 @@
+[
+  [
+    {
+      "id": "First",
+      "design": "Star",
+      "edition": "Early"
+    },
+    {
+      "id": "Second",
+      "design": "Star",
+      "edition": "Late"
+    },
+    {
+      "id": "Third",
+      "design": "Moon",
+      "edition": "Late"
+    }
+  ],
+  [
+    {
+      "design": "Star",
+      "copies": 2
+    }
+  ]
+]
