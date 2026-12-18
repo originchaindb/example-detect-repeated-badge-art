@@ -1,6 +1,6 @@
 # Detect repeated badge art
 
-**Mint collecting** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3504) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#detect-repeated-badge-art)
+**Mint collecting** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3504)
 
 **Are these two files really identical?** A collector has two editions with the same badge picture. Similarity helps find possible copies. An exact file check answers a narrower question.
 
